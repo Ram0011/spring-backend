@@ -1,9 +1,12 @@
 package com.flatbuddy.backend.entity;
 
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import jakarta.persistence.*;
 
 @Entity
 @Table(name = "City")
+@JsonIgnoreProperties({"hibernateLazyInitializer", "handler"})
+
 public class City {
 
     @Id

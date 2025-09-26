@@ -12,6 +12,7 @@ public class PropertyRequest {
     private String amenities;
     private Float rent;
     private Integer cityid;
+    private Integer userid; // ✅ New field
     private List<MultipartFile> images;
 
     // Getters and Setters
@@ -62,6 +63,14 @@ public class PropertyRequest {
 
     public void setCityid(Integer cityid) {
         this.cityid = cityid;
+    }
+
+    public Integer getUserid() {
+        return userid;
+    }
+
+    public void setUserid(Integer userid) {
+        this.userid = userid;
     }
 
     public List<MultipartFile> getImages() {
